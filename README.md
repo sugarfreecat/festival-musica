@@ -1,16 +1,13 @@
-<div align="center">
-
 # 🎵 Festival de Música — Sales Data Analysis
 
 **Exploratory Data Analysis of a fictional music festival's ticket sales**
 
-[![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
-[![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-F37626?logo=jupyter&logoColor=white)](https://jupyter.org/)
-[![Pandas](https://img.shields.io/badge/Pandas-Data_Analysis-150458?logo=pandas&logoColor=white)](https://pandas.pydata.org/)
-[![Status](https://img.shields.io/badge/Project-In_Progress-orange)](#project-status)
-[![License](https://img.shields.io/badge/License-MIT-lightgrey)](LICENSE)
-
-</div>
+![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-F37626?logo=jupyter&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-Data_Analysis-150458?logo=pandas&logoColor=white)
+![Excel](https://img.shields.io/badge/Microsoft_Excel-Reporting-217346?logo=microsoft-excel&logoColor=white)
+![Status](https://img.shields.io/badge/Project-In_Progress-orange)
+![License](https://img.shields.io/badge/License-MIT-lightgrey)
 
 ---
 
@@ -21,7 +18,7 @@
 
 This ongoing data analytics project explores ticket sales data from a fictional music festival. The goal is to turn raw data into business-oriented insights that can support decisions about event programming, ticket allocation, revenue opportunities, and marketing priorities.
 
-The analysis combines sales records with attraction-level information to investigate sales volume, revenue, ticket prices, and patterns across ticket types and music genres.
+The project combines data ingestion, exploratory data analysis, statistical investigation, and Excel-based reporting to investigate sales volume, revenue, ticket prices, and patterns across ticket types and music genres.
 
 > **Data disclaimer:** The datasets used in this project are fictional and intended for learning, experimentation, and portfolio demonstration. Findings should not be interpreted as real-world market results.
 
@@ -42,37 +39,53 @@ The analysis aims to support decisions such as:
 3. **Exploratory analysis** — calculate descriptive statistics and compare sales across ticket categories and music genres.
 4. **Distribution analysis** — examine skewness, percentiles, value ranges, and potential outliers.
 5. **Visualization & interpretation** — use charts to communicate findings.
-6. **Business recommendations** — translate analytical results into practical recommendations and document limitations.
+6. **Excel reporting** — analyze ticket sales metrics by ticket type and payment method using pivot tables, dynamic reports, and dashboards.
+7. **Business recommendations** — translate analytical results into practical recommendations and document limitations.
 
 ## Repository Structure
 
 ```text
 festival-musica/
 ├── data/
-│   ├── raw/                 # Original datasets
-│   └── processed/            # Cleaned / analysis-ready datasets
+│   ├── raw/                         # Original datasets
+│   └── processed/                    # Cleaned / analysis-ready datasets
 ├── ingestion/
-│   └── data_ingestion.ipynb # Data generation, upload and validation workflow
+│   └── data_ingestion.ipynb           # Data generation, upload and validation workflow
 ├── notebooks/
 │   └── 01_analise_exploratoria_vendas.ipynb
-│                               # Ticket-sales exploratory analysis
+│                                      # Ticket-sales exploratory analysis
+├── reports/
+│   └── excel/
+│       └── relatorio_dinamico_festival.xlsx
+│                                      # Dynamic Excel report and dashboard
 └── README.md
 ```
 
-## Notebooks
+## Project Deliverables
 
-| Notebook | Description |
+| Deliverable | Description |
+|---|---|
+| Data ingestion notebook | Generates, uploads, and validates fictional festival datasets. |
+| Exploratory analysis notebook | Investigates data quality, sales distributions, ticket categories, and music genres. |
+| Excel report | Dynamic Excel report analyzing ticket sales by ticket type and payment method, featuring pivot tables, data verification, and a dashboard. |
+
+## Notebooks & Reports
+
+| File | Description |
 |---|---|
 | [`ingestion/data_ingestion.ipynb`](ingestion/data_ingestion.ipynb) | Connects to Google Sheets, prepares fictional attraction records, uploads CSV datasets in batches, and validates row counts and column headers. |
 | [`notebooks/01_analise_exploratoria_vendas.ipynb`](notebooks/01_analise_exploratoria_vendas.ipynb) | Inspects the datasets, checks data quality and relationships, explores ticket-sale values and compares ticket types and music genres using descriptive statistics and charts. |
+| [`reports/excel/relatorio_dinamico_festival.xlsx`](reports/excel/relatorio_dinamico_festival.xlsx) | Excel-based dynamic report featuring data organization, pivot tables, sales reporting by ticket type and payment method, data verification, and a dashboard. |
 
 ## Analysis Topics
 
 - Data types, missing values, duplicate records, and foreign-key consistency.
 - Descriptive statistics: count, mean, median, standard deviation, minimum, maximum, and quantiles.
 - Sales volume and revenue by ticket type and music genre.
+- Ticket sales metrics by payment method and ticket type using Excel pivot tables and dashboards.
 - Ticket-price distribution, skewness, and outlier assessment using the IQR rule.
 - Visual exploration with histograms, boxplots, and categorical bar charts.
+- Dynamic reporting and data exploration using Excel pivot tables and dashboards.
 - Business-oriented interpretation and recommendations.
 
 ## Tech Stack
@@ -81,6 +94,7 @@ festival-musica/
 - **Pandas** — data manipulation and aggregation
 - **NumPy** — numerical operations
 - **Matplotlib & Seaborn** — visualization
+- **Microsoft Excel** — dynamic reporting, pivot tables, and dashboards
 - **Jupyter Notebook / Google Colab** — interactive analysis
 - **gspread** — Google Sheets integration
 - **Faker** — fictional data generation
@@ -143,7 +157,7 @@ The notebooks currently use CSV datasets for attractions and ticket sales. Data 
 
 🚧 **In progress**
 
-The project is being developed iteratively. Notebook contents, analytical questions, visualizations, and recommendations may change as the analysis evolves.
+The project is being developed iteratively. Data ingestion, exploratory analysis, and Excel reporting are part of the current development stages. Notebook contents, analytical questions, visualizations, reports, and recommendations may evolve as the project progresses.
 
 ## Limitations
 
@@ -165,7 +179,7 @@ The project is being developed iteratively. Notebook contents, analytical questi
 
 Este projeto de análise de dados, ainda em desenvolvimento, explora dados de vendas de ingressos de um festival de música fictício. O objetivo é transformar dados brutos em insights orientados ao negócio que apoiem decisões sobre programação de eventos, distribuição de ingressos, oportunidades de faturamento e prioridades de marketing.
 
-A análise combina registros de vendas com informações sobre atrações para investigar volume de vendas, faturamento, valores de ingressos e padrões por tipo de ingresso e gênero musical.
+O projeto combina ingestão de dados, análise exploratória, investigação estatística e relatórios em Excel para analisar volume de vendas, faturamento, valores de ingressos e padrões por tipo de ingresso e gênero musical.
 
 > **Aviso sobre os dados:** As bases utilizadas são fictícias e têm finalidade educacional, de experimentação e demonstração de portfólio. Os resultados não devem ser interpretados como dados reais de mercado.
 
@@ -186,37 +200,53 @@ A análise busca apoiar decisões como:
 3. **Análise exploratória** — calcular estatísticas descritivas e comparar vendas por tipo de ingresso e gênero musical.
 4. **Análise de distribuição** — avaliar assimetria, percentis, faixas de valores e possíveis outliers.
 5. **Visualização e interpretação** — utilizar gráficos para comunicar os resultados.
-6. **Recomendações de negócio** — transformar os resultados analíticos em recomendações práticas e documentar limitações.
+6. **Relatórios em Excel** — analisar métricas de vendas por tipo de ingresso e forma de pagamento utilizando tabelas dinâmicas, relatórios e dashboards.
+7. **Recomendações de negócio** — transformar os resultados analíticos em recomendações práticas e documentar limitações.
 
 ## Estrutura do Repositório
 
 ```text
 festival-musica/
 ├── data/
-│   ├── raw/                  # Dados originais
-│   └── processed/             # Dados tratados / prontos para análise
+│   ├── raw/                          # Dados originais
+│   └── processed/                     # Dados tratados / prontos para análise
 ├── ingestion/
-│   └── data_ingestion.ipynb  # Fluxo de geração, envio e validação de dados
+│   └── data_ingestion.ipynb            # Fluxo de geração, envio e validação de dados
 ├── notebooks/
 │   └── 01_analise_exploratoria_vendas.ipynb
-│                               # Análise exploratória de vendas de ingressos
+│                                       # Análise exploratória de vendas de ingressos
+├── reports/
+│   └── excel/
+│       └── relatorio_dinamico_festival.xlsx
+│                                       # Relatório dinâmico e dashboard em Excel
 └── README.md
 ```
 
-## Notebooks
+## Entregáveis do Projeto
 
-| Notebook | Descrição |
+| Entregável | Descrição |
+|---|---|
+| Notebook de ingestão de dados | Gera, envia e valida as bases fictícias do festival. |
+| Notebook de análise exploratória | Investiga qualidade dos dados, distribuições de vendas, categorias de ingresso e gêneros musicais. |
+| Relatório em Excel | Relatório dinâmico em Excel com análise de vendas por tipo de ingresso e forma de pagamento, tabelas dinâmicas, conferência de dados e dashboard. |
+
+## Notebooks e Relatórios
+
+| Arquivo | Descrição |
 |---|---|
 | [`ingestion/data_ingestion.ipynb`](ingestion/data_ingestion.ipynb) | Conecta ao Google Sheets, prepara registros fictícios de atrações, envia bases CSV em lotes e valida quantidade de linhas e cabeçalhos. |
 | [`notebooks/01_analise_exploratoria_vendas.ipynb`](notebooks/01_analise_exploratoria_vendas.ipynb) | Inspeciona as bases, verifica qualidade e relacionamentos, explora valores de venda e compara tipos de ingresso e gêneros musicais com estatísticas descritivas e gráficos. |
+| [`reports/excel/relatorio_dinamico_festival.xlsx`](reports/excel/relatorio_dinamico_festival.xlsx) | Relatório dinâmico em Excel com organização dos dados, tabelas dinâmicas, análises de vendas por tipo de ingresso e forma de pagamento, conferência de dados e dashboard. |
 
 ## Tópicos de Análise
 
 - Tipos de dados, valores ausentes, registros duplicados e consistência de chaves estrangeiras.
 - Estatística descritiva: contagem, média, mediana, desvio padrão, mínimo, máximo e quantis.
 - Volume de vendas e faturamento por tipo de ingresso e gênero musical.
+- Métricas de vendas por forma de pagamento e tipo de ingresso utilizando tabelas dinâmicas e dashboards no Excel.
 - Distribuição dos valores de ingresso, assimetria e avaliação de outliers pela regra do IQR.
 - Exploração visual com histogramas, boxplots e gráficos de barras categóricos.
+- Relatórios dinâmicos e exploração de dados utilizando tabelas dinâmicas e dashboards no Excel.
 - Interpretação orientada ao negócio e recomendações.
 
 ## Tecnologias
@@ -225,6 +255,7 @@ festival-musica/
 - **Pandas** — manipulação e agregação de dados
 - **NumPy** — operações numéricas
 - **Matplotlib & Seaborn** — visualização de dados
+- **Microsoft Excel** — relatórios dinâmicos, tabelas dinâmicas e dashboards
 - **Jupyter Notebook / Google Colab** — análise interativa
 - **gspread** — integração com Google Sheets
 - **Faker** — geração de dados fictícios
@@ -287,7 +318,7 @@ Os notebooks utilizam arquivos CSV para as bases de atrações e vendas de ingre
 
 🚧 **Em desenvolvimento**
 
-O projeto está sendo construído de forma iterativa. Os notebooks, perguntas analíticas, visualizações e recomendações podem mudar à medida que a análise evolui.
+O projeto está sendo construído de forma iterativa. A ingestão de dados, análise exploratória e elaboração de relatórios em Excel fazem parte das etapas atuais. Os notebooks, perguntas analíticas, visualizações, relatórios e recomendações podem evoluir conforme o projeto avança.
 
 ## Limitações
 
