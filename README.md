@@ -99,6 +99,9 @@ festival-musica/
 - **gspread** — Google Sheets integration
 - **Faker** — fictional data generation
 
+## Dashboard Preview (Excel)
+![Festival Sales Dashboard](reports/images/excel_dashboard.png)
+
 ## Getting Started
 
 ### 1. Clone the repository
@@ -259,6 +262,10 @@ festival-musica/
 - **Jupyter Notebook / Google Colab** — análise interativa
 - **gspread** — integração com Google Sheets
 - **Faker** — geração de dados fictícios
+
+## Preview do Dashboard (Excel)
+
+![Dashboard de Vendas do Festival de Música](reports/images/excel_dashboard.png)
 
 ## Como Executar
 
